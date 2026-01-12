@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Raleway:wght@400;600;700&display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Raleway:wght@400;600;700&display=swap"
+            rel="stylesheet">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="img/svg/favicon.svg">
+    <title>FasterUI</title>
+</head>
+
+
+<body>
+    <header id="home" class="header" style="background-image: url('img/background-main-img.webp');">
+        <div class="container">
+            <div data-animation="track" class="header__content-wrapper">
+                <div class="header__inner animate-hidden">
+                    <a class="header__logo" href="index.html"><img src="img/svg/Logo.svg" alt=""></a>
+                    <div class="menu-wrap">
+                        <nav class="menu-nav">
+                            <ul class="menu-nav__list">
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#about">About</a></li>
+                                <li><a href="#works">How it Works</a></li>
+                                <li><a href="#services">Services</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <div class="auth-buttons">
+                        <button class="auth-buttons__login"><span>Sign In</span></button>
+                        <button class="auth-buttons__signup active"><span>Sign Up</span></button>
+                    </div>
+
+                    <button class="burger" aria-label="Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+
+                <div data-animation="track" class="header__content animate-hidden">
+                    <h1 class="header__title">Awesome UI Dark Template for Webflow Agency</h1>
+                    <a class="header__btn" href="#form">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main style="background-image: url('img/background-main-img.webp');">
+        <section id="about" class="section-1">
+            <div class="what">
+                <div class="container">
+                    <h2 class="what__title title">What We do</h2>
+                    <div class="what__items">
+                        <div data-animation="track" class="what__item item-1 animate-hidden">
+                            <div class="what__item-icon"><img src="img/svg/icon-1.svg" alt=""></div>
+                            <h4 class="what__item-title">Web Design</h4>
+                            <p class="what__item-text">From concept to launch, we create stunning, user-centric
+                                websites that elevate your brand and engage your audience.</p>
+                        </div>
+                        <div data-animation="track" class="what__item item-2 animate-hidden">
+                            <div class="what__item-icon"><img src="img/svg/icon-2.svg" alt=""></div>
+                            <h4 class="what__item-title">UI/UX Design</h4>
+                            <p class="what__item-text">From concept to launch, we create stunning, user-centric
+                                websites that elevate your brand and engage your audience.</p>
+                        </div>
+                        <div data-animation="track" class="what__item item-3 animate-hidden">
+                            <div class="what__item-icon"><img src="img/svg/icon-3.svg" alt=""></div>
+                            <h4 class="what__item-title">Responsive Design</h4>
+                            <p class="what__item-text">From concept to launch, we create stunning, user-centric
+                                websites that elevate your brand and engage your audience.</p>
+                        </div>
+                        <div data-animation="track" class="what__item item-4 animate-hidden">
+                            <div>
+                                <div class="what__item-icon"><img src="img/svg/icon-4.svg" alt=""></div>
+                                <h4 class="what__item-title">E-commerce Solutions:</h4>
+                                <p class="what__item-text">From concept to launch, we create stunning, user-centric
+                                    websites that elevate your brand and engage your audience.</p>
+                            </div>
+                            <div class="what__item-img"><img src="img/img-whatwedo.avif" alt=""></div>
+                        </div>
+                        <div data-animation="track" class="what__item item-5 animate-hidden">
+                            <div>
+                                <div class="what__item-icon"><img src="img/svg/icon-5.svg" alt=""></div>
+                                <h4 class="what__item-title">Webflow</h4>
+                                <p class="what__item-text">From concept to launch, we create stunning, user-centric
+                                    websites that elevate your brand and engage your audience.</p>
+                            </div>
+                            <div class="what__item-img"><img src="img/svg/icon-big.svg" alt=""></div>
+                        </div>
+                        <div data-animation="track" class="what__item item-6 animate-hidden">
+                            <div class="what__item-icon"><img src="img/svg/icon-6.svg" alt=""></div>
+                            <h4 class="what__item-title">Custom Development</h4>
+                            <p class="what__item-text">From concept to launch, we create stunning, user-centric
+                                websites that elevate your brand and engage your audience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="works" class="section-2">
+            <div class="slider-container">
+                <div class="slider-block">
+                    <img class="slider-block__bg bg-rotate" src="img/sliderbg.png" alt="" loading="lazy">
+                    <h2 class="title">Check our Work</h2>
+                    <p class="slider-block__text">Take a look at some of our recent projects to see how we' ve helped
+                        businesses like yours succeed online.</p>
+                    <div class="swiper-button-container">
+                        <div class="swiper-button-prev swiper-button">
+                            <svg class="arrow-icon" viewBox="0 0 16 8" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15 4H1M1 4L4 7M1 4L4 1" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="swiper-button-next swiper-button">
+                            <svg viewBox="0 0 16 8" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15 4H1M1 4L4 7M1 4L4 1" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide"><img src="img/slider1.avif" alt="" loading="lazy"></div>
+                            <div class="swiper-slide"><img src="img/slider2.avif" alt="" loading="lazy"></div>
+                            <div class="swiper-slide"><img src="img/slider3.avif" alt="" loading="lazy"></div>
+                            <div class="swiper-slide"><img src="img/slider1.avif" alt="" loading="lazy"></div>
+                            <div class="swiper-slide"><img src="img/slider3.avif" alt="" loading="lazy"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="services" class="section-3">
+            <div class="container">
+                <div data-animation="track" class="rating-block animate-hidden">
+                    <img src="img/reviews-people.png" alt="reviews" loading="lazy">
+                    <div>
+                        <div class="quantity"><span class="rating">5.0 </span>Based on<span class="count"> 145
+                            </span>Reviews</div>
+                        <div class="stars">
+                            <img src="img/svg/Star 1.svg" alt="">
+                            <img src="img/svg/Star 1.svg" alt="">
+                            <img src="img/svg/Star 1.svg" alt="">
+                            <img src="img/svg/Star 1.svg" alt="">
+                            <img src="img/svg/Star 1.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-services">
+                    <div data-animation="track" class="pricing animate-hidden">
+                        <div>
+                            <h3 class="title">Pricing</h3>
+                            <p class="pricing-text">Take a look at some of our recent projects to see how we've helped
+                                businesses like yours succeed online.</p>
+                        </div>
+                        <div class="pricing-item">
+                            <h4 class="pricing-subtitle">Let’s Schedule a Meeting</h4>
+                            <button class="pricing-btn">Schedule Meeting</button>
+                        </div>
+                    </div>
+                    <div data-animation="track" class="services animate-hidden">
+                        <h4 class="services-title">Unlimited Services</h4>
+                        <p class="services-text">Take a look at some of our recent projects to see how we've helped
+                            businesses like yours succeed online.</p>
+                        <div class="ul-flex">
+                            <ul class="services-list">
+                                <li class="services-li">Unlimited requests</li>
+                                <li class="services-li">Unlimited requests</li>
+                                <li class="services-li">Unlimited requests</li>
+                            </ul>
+                            <ul class="services-list">
+                                <li class="services-li">Unlimited requests</li>
+                                <li class="services-li">Unlimited requests</li>
+                                <li class="services-li">Unlimited requests</li>
+                            </ul>
+                        </div>
+                        <div class="price">
+                            <span class="price-value">$3,250</span>
+                            <span class="price-period">/mo</span>
+                            <img src="img/svg/arrow.svg" alt="arrow">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-4">
+            <div class="block-accordion">
+                <img class="block-accordion__bg" src="img/bg.png" alt="">
+                <div class="container">
+                    <div class="block-accordion__flex">
+                        <h2 data-animation="track" class="block-accordion__title title animate-hidden">
+                            Frequently Asked Questions
+                        </h2>
+                        <div class="ex ex-3">
+                            <ul data-animation="track" class="accordion-list animate-hidden">
+                                <li class="accordion">
+                                    <button class="accordion__control" aria-expanded="false">
+                                        <span class="accordion__title">How can I contact Inkyy Team?</span>
+                                        <span class="accordion__icon"></span>
+                                    </button>
+                                    <div class="accordion__content" aria-hidden="true">
+                                        You can reach us through our contact form on our website or by emailing us at
+                                        <strong>hello@inkyy.com </strong>We typically respond within 24 hours.
+                                    </div>
+                                </li>
+                                <li class="accordion">
+                                    <button class="accordion__control" aria-expanded="false">
+                                        <span class="accordion__title">What services do you offer?</span>
+                                        <span class="accordion__icon"></span>
+                                    </button>
+                                    <div class="accordion__content" aria-hidden="true">
+                                        You can reach us through our contact form on our website or by emailing us at
+                                        <strong>hello@inkyy.com </strong>We typically respond within 24 hours.
+                                    </div>
+                                </li>
+                                <li class="accordion">
+                                    <button class="accordion__control" aria-expanded="false">
+                                        <span class="accordion__title">Do you provide website maintenance
+                                            services?</span>
+                                        <span class="accordion__icon"></span>
+                                    </button>
+                                    <div class="accordion__content" aria-hidden="true">
+                                        You can reach us through our contact form on our website or by emailing us at
+                                        <strong>hello@inkyy.com </strong>We typically respond within 24 hours.
+                                    </div>
+                                </li>
+                                <li class="accordion">
+                                    <button class="accordion__control" aria-expanded="false">
+                                        <span class="accordion__title"> How long does it take to design and develop a
+                                            website?</span>
+                                        <span class="accordion__icon"></span>
+                                    </button>
+                                    <div class="accordion__content" aria-hidden="true">
+                                        You can reach us through our contact form on our website or by emailing us at
+                                        <strong>hello@inkyy.com </strong>We typically respond within 24 hours.
+                                    </div>
+                                </li>
+                                <li class="accordion">
+                                    <button class="accordion__control" aria-expanded="false">
+                                        <span class="accordion__title">Do you require a deposit for projects?</span>
+                                        <span class="accordion__icon"></span>
+                                    </button>
+                                    <div class="accordion__content" aria-hidden="true">
+                                        You can reach us through our contact form on our website or by emailing us at
+                                        <strong>hello@inkyy.com </strong>We typically respond within 24 hours.
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section class="section-5">
+            <div id="form" class="form-block">
+                <img class="form-block__img-left" src="img/form-img.png" alt="" loading="lazy">
+                <img class="form-block__img-right" src="img/form-bg.png" alt="" loading="lazy">
+                <div class="container">
+                    <h2 class="form-block__title title">Let’s Get in Touch</h2>
+                    <form>
+                        <div class="form-group">
+                            <label for="email">email</label>
+                            <input type="email" id="email" placeholder="example@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="fullname">name</label>
+                            <input type="text" id="fullname" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">message</label>
+                            <textarea id="message" placeholder="Write your message..." required></textarea>
+                        </div>
+                        <button type="submit">Get in Touch</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer data-animation="track" class="footer animate-hidden"
+        style="background-image: url('img/background-main-img.webp');">
+        <img class="footer__bg-img" src="img/bottom-bg.webp" alt="" loading="lazy">
+        <div class="container bg">
+            <a class="footer__logo" href="#"><img src="img/svg/Logo.svg" alt=""></a>
+            <div class="footer__items">
+                <div class="footer__item">
+                    <p class="footer__item-text">Ready to elevate your online presence? Contact us today to discuss
+                        your
+                        project and discover how we can bring your vision to life.
+                    </p>
+                    <div id="clone-menu"></div>
+                </div>
+                <div class="footer__item">
+                    <p class="footer__powered-by"><img src="img/svg/heart.svg" alt=""> Made with love powered by
+                        inkyy.com
+                    </p>
+                    <nav class="footer__item-social" aria-label="social media">
+                        <ul>
+                            <li class="li-blur"><a href="#"><img src="img/svg/inst.svg" alt="Instagram"></a></li>
+                            <li class="li-blur"><a href="#"><img src="img/svg/in.svg" alt="LinkedIn"></a></li>
+                            <li class="li-blur"><a href="#"><img src="img/svg/tt.svg" alt="TikTok"></a></li>
+                            <li class="li-blur"><a href="#"><img src="img/svg/Frame.svg" alt="YouTube"></a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+    </footer>
+
+    <div class="animate-switcher">
+
+        <label class="animate-checkbox-label" for="animate-checkbox">
+            <input class="animate-checkbox" type="checkbox" id="animate-checkbox" checked>
+
+            <svg class="circle-text" viewBox="0 0 200 200">
+                <defs>
+                    <path id="circlePath" d="M 100, 100 m -75, 0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0" />
+                </defs>
+                <text class="text-path">
+                    <textPath href="#circlePath">
+                        ANIMATION • ANIMATION • ANIMATION •
+                    </textPath>
+                </text>
+            </svg>
+
+            <svg class="check-img" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 50 50">
+                <path
+                    d="M 41.9375 8.625 C 41.273438 8.648438 40.664063 9 40.3125 9.5625 L 21.5 38.34375 L 9.3125 27.8125 C 8.789063 27.269531 8.003906 27.066406 7.28125 27.292969 C 6.5625 27.515625 6.027344 28.125 5.902344 28.867188 C 5.777344 29.613281 6.078125 30.363281 6.6875 30.8125 L 20.625 42.875 C 21.0625 43.246094 21.640625 43.410156 22.207031 43.328125 C 22.777344 43.242188 23.28125 42.917969 23.59375 42.4375 L 43.6875 11.75 C 44.117188 11.121094 44.152344 10.308594 43.78125 9.644531 C 43.410156 8.984375 42.695313 8.589844 41.9375 8.625 Z">
+                </path>
+            </svg>
+
+        </label>
+
+    </div>
+
+    <button class="scroll-top">
+        <svg viewBox="0 0 16 8" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 4H1M1 4L4 7M1 4L4 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </svg>
+    </button>
+
+    <div class="popup">
+        <div class="popup__body">
+            <h5>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dicta consectetur porro vero veniam corrupti.
+                Ratione id quam nesciunt quas quia voluptate accusantium labore in doloribus distinctio. Unde placeat
+                aut tempore fugit aliquam voluptate fuga voluptatum. Quasi dolorem, eaque ipsa dolore inventore cumque
+                officiis odit, adipisci ipsum totam non fugit magnam.</h5>
+            <div class="popup__close"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/animation.js"></script>
+</body>
+
+</html>
